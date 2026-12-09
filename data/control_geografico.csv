@@ -1,15 +1,15 @@
-﻿CCT,Alcaldía,Observación
-09PES0628M,Cuajimalpa de Morelos,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PES0689Z,Xochimilco,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN0091K,Venustiano Carranza,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN0194G,Tlalpan,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN0196E,Cuauhtémoc,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN0204X,Miguel Hidalgo,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN2851P,Iztacalco,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN3149O,Cuajimalpa de Morelos,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN3529X,Miguel Hidalgo,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PJN3606L,Cuajimalpa de Morelos,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PPR0391Y,Iztacalco,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PPR0878Z,Xochimilco,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PPR0895P,Cuajimalpa de Morelos,Ubicación pendiente de validar; se conserva en las estadísticas.
-09PPR1314Z,Cuajimalpa de Morelos,Ubicación pendiente de validar; se conserva en las estadísticas.
+﻿CCT,Alcaldía,Observación,Longitud,Latitud,Alcaldía espacial,AGEB,Fuente
+09PES0628M,Cuajimalpa de Morelos,Coordenadas proporcionadas por DPE: el punto se ubica en Álvaro Obregón; se conserva la alcaldía administrativa Cuajimalpa de Morelos de la base estadística.,-99.278414,19.336245,Álvaro Obregón,0901000011769,CCTPENDIENTES.xlsx
+09PES0689Z,Xochimilco,Coordenadas proporcionadas por DPE: el punto se ubica en Tláhuac; se conserva la alcaldía administrativa Xochimilco de la base estadística.,-99.006101,19.248288,Tláhuac,0901100010819,CCTPENDIENTES.xlsx
+09PJN2851P,Iztacalco,Coordenadas proporcionadas por DPE: el punto se ubica en Benito Juárez; se conserva la alcaldía administrativa Iztacalco de la base estadística.,-99.152397,19.371614,Benito Juárez,0901400010774,CCTPENDIENTES.xlsx
+09PJN3149O,Cuajimalpa de Morelos,Coordenadas proporcionadas por DPE: el punto se ubica en Álvaro Obregón; se conserva la alcaldía administrativa Cuajimalpa de Morelos de la base estadística.,-99.278414,19.336245,Álvaro Obregón,0901000011769,CCTPENDIENTES.xlsx
+09PJN3606L,Cuajimalpa de Morelos,Coordenadas proporcionadas por DPE: el punto se ubica en Álvaro Obregón; se conserva la alcaldía administrativa Cuajimalpa de Morelos de la base estadística.,-99.288522,19.330048,Álvaro Obregón,090100001135A,CCTPENDIENTES.xlsx
+09PPR0391Y,Iztacalco,Coordenadas proporcionadas por DPE: el punto se ubica en Benito Juárez; se conserva la alcaldía administrativa Iztacalco de la base estadística.,-99.1338,19.392,Benito Juárez,0901400010172,CCTPENDIENTES.xlsx
+09PPR0895P,Cuajimalpa de Morelos,Coordenadas proporcionadas por DPE: el punto se ubica en Álvaro Obregón; se conserva la alcaldía administrativa Cuajimalpa de Morelos de la base estadística.,-99.278414,19.336245,Álvaro Obregón,0901000011769,CCTPENDIENTES.xlsx
+09PPR1314Z,Cuajimalpa de Morelos,Coordenadas proporcionadas por DPE: el punto se ubica en Álvaro Obregón; se conserva la alcaldía administrativa Cuajimalpa de Morelos de la base estadística.,-99.288151,19.330195,Álvaro Obregón,090100001135A,CCTPENDIENTES.xlsx
+09PJN0091K,Venustiano Carranza,Coordenadas proporcionadas por DPE (CCTPENDIENTES.xlsx). Latitud normalizada por pérdida del separador decimal.,-99.1003361765039,19.4339061157971,Venustiano Carranza,090170001055A,CCTPENDIENTES.xlsx
+09PJN0194G,Tlalpan,Coordenadas proporcionadas por DPE (CCTPENDIENTES.xlsx). Latitud normalizada por pérdida del separador decimal.,-99.1810166866355,19.276696689023,Tlalpan,0901200011072,CCTPENDIENTES.xlsx
+09PJN0196E,Cuauhtémoc,Coordenadas proporcionadas por DPE (CCTPENDIENTES.xlsx).,-99.1538895071864,19.4491214645006,Cuauhtémoc,0901500010485,CCTPENDIENTES.xlsx
+09PJN0204X,Miguel Hidalgo,Coordenadas proporcionadas por DPE (CCTPENDIENTES.xlsx). Latitud normalizada por pérdida del separador decimal.,-99.2012765853134,19.4433671977719,Miguel Hidalgo,0901600010444,CCTPENDIENTES.xlsx
+09PJN3529X,Miguel Hidalgo,Coordenadas proporcionadas por DPE: el punto se ubica en Cuauhtémoc; se conserva la alcaldía administrativa Miguel Hidalgo de la base estadística.,-99.17530556,19.40583611,Cuauhtémoc,0901500011426,CCTPENDIENTES.xlsx
+09PPR0878Z,Xochimilco,Coordenadas proporcionadas por DPE: el punto se ubica en Tláhuac; se conserva la alcaldía administrativa Xochimilco de la base estadística.,-99.006101,19.248288,Tláhuac,0901100010819,CCTPENDIENTES.xlsx

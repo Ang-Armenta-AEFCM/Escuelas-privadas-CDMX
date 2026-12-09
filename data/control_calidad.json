@@ -2,15 +2,15 @@
   "cobertura": {
     "cct": 2905,
     "inmuebles": 2007,
-    "geo_valid": 2891,
-    "geo_warning": 14,
-    "geo_updated": 158,
+    "geo_valid": 2905,
+    "geo_warning": 0,
+    "geo_updated": 172,
     "f911": 2854,
     "siie": 2738,
     "hli": 2150,
     "hli_positive": 17,
     "pgi_positive": 39,
-    "ageb": 2886,
+    "ageb": 2900,
     "imv": 2646,
     "sigpe_present": 2657,
     "sigpe_valid": 0,
@@ -61,7 +61,8 @@
       "2035_2036": 188420
     },
     "international": 7893,
-    "international_cct": 1256
+    "international_cct": 1256,
+    "geo_dpe_discrepancias": 10
   },
   "cct_alcaldia_distinta_entre_fuentes": [
     "09PES0008E"
